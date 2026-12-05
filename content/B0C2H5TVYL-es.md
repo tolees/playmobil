@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'PLAYMOBIL Excursión en Bicicleta de montaña'
-date: 2026-12-04 10:29:47
+date: 2026-12-05 11:23:44
 image: 'https://m.media-amazon.com/images/I/51cYfY07tEL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0C2H5TVYL/?tag=tolees-21'
 descuento: '28.26'
-average: '17.968947368421052'
+average: '17.967142857142857'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

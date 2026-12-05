@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'PLAYMOBIL | Christmas | Bola de Navidad : Concepteur de jouets | Boule Festive Avec Père Noël inventeur et Cheval jouet | para niños a Partir de 4 años | 72222'
-date: 2026-11-24 09:25:39
+date: 2026-12-04 17:05:37
 image: 'https://m.media-amazon.com/images/I/41BGhRLHL+L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0GSH3QWL1-es PLAYMOBIL | Christmas | Bola de Navidad : Concepteur de...'
 sku: 'B0GSH3QWL1-es'
 tags: [ 'playmobil','🇪🇸', ]
-actualPrice: 7.99 EUR
+actualPrice: 8.0 EUR
 currency: EUR
-price: 7.99
+price: 8.0
 comparePrice: 9.99 EUR
 prodname: 'PLAYMOBIL | Christmas | Bola de Navidad : Concepteur de jouets | Boule Festive Avec Père Noël inventeur et Cheval jouet | para niños a Partir de 4 años | 72222'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0GSH3QWL1/?tag=tolees-21'
-descuento: '20.02'
-average: '7.99'
+descuento: '19.92'
+average: '7.995'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
