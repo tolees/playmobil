@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Desarrolla la imaginación y la creatividad
-- Contiene 39 piezas
-- Con operativa ballesta
 - Incluye dos figuras y varios accesorios
+- Con operativa ballesta
+- Contiene 39 piezas
+- Desarrolla la imaginación y la creatividad
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B07JLS3T3Q{{</world>}}

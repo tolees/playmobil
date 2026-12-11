@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'PLAYMOBIL Family Fun 70088 Caravana de Verano A Partir de 4 años'
-date: 2026-12-08 22:04:49
+date: 2026-12-10 21:59:33
 image: 'https://m.media-amazon.com/images/I/51yTaSuK-fL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07JLFJKPQ/?tag=tolees-21'
 descuento: '40.32'
-average: '45.481017441860281'
+average: '45.435404624277275'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
