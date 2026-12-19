@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Playmobil Furgoneta Volkswagen T1 Edición ESP'
-date: 2026-12-11 10:35:46
+date: 2026-12-19 01:21:04
 image: 'https://m.media-amazon.com/images/I/41-0h6mvSYL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0GTTW451Y/?tag=tolees-21'
 descuento: '16.37'
-average: '15.128'
+average: '15.181875'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

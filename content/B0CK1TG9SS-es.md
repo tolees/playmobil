@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'PLAYMOBIL 71471 Vétérinaire Avec animaux de la Ferme'
-date: 2026-12-07 17:36:34
+date: 2026-12-18 10:30:35
 image: 'https://m.media-amazon.com/images/I/510OIHawE5L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CK1TG9SS/?tag=tolees-21'
 descuento: '25.01'
-average: '14.243684210526311'
+average: '14.3147619047619'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

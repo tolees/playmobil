@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Maletín en el que podrás guardar todos los accesorios
-- Contiene 19 piezas
 - Desarrolla la imaginación y la creatividad
 - Incluye una figura y varios accesorios
+- Contiene 19 piezas
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B01N3MJYBU{{</world>}}

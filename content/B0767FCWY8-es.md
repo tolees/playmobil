@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'PLAYMOBIL Jugador de Bolos'
-date: 2026-12-11 09:22:41
+date: 2026-12-18 11:35:47
 image: 'https://m.media-amazon.com/images/I/51fnTeU1OyL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0767FCWY8/?tag=tolees-21'
 descuento: '51.15'
-average: '5.0'
+average: '5.2'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
