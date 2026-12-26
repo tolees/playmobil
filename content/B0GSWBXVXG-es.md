@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'PLAYMOBIL | Vehículos | 80 años de Vespa: Estilo icónico'
-date: 2026-12-21 14:11:23
+date: 2026-12-25 08:45:36
 image: 'https://m.media-amazon.com/images/I/41SxkY1iZAL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0GSWBXVXG/?tag=tolees-21'
 descuento: '37.96'
-average: '11.260000000000002'
+average: '11.042222222222223'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

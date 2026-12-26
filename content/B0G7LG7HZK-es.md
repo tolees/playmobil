@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'PLAYMOBIL My Life Estadio de Fútbol'
-date: 2026-12-24 10:23:13
+date: 2026-12-25 10:44:24
 image: 'https://m.media-amazon.com/images/I/51vaBKI69tL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0G7LG7HZK/?tag=tolees-21'
 descuento: '34.39'
-average: '24.990000000000006'
+average: '24.545555555555563'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
