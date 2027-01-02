@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'PLAYMOBIL | Country | Casa de Campo | Vivienda con balcón Cocina Camas Animales y numerosos Accesorios | para niños a Partir de 4 años | 72162'
-date: 2026-12-30 20:21:56
+date: 2027-01-02 15:20:15
 image: 'https://m.media-amazon.com/images/I/51Vmp+xkVeL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0G7M35GFN/?tag=tolees-21'
 descuento: '16.67'
-average: '46.9325'
+average: '47.272222222222219'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'PLAYMOBIL Action Heroes 71466 Moto de Bomberos con una Radio y un extintor Juegos de rol imaginativos y Divertidos Juguetes para niños a Partir de 4 años'
-date: 2026-12-27 17:26:36
+date: 2027-01-02 10:19:30
 image: 'https://m.media-amazon.com/images/I/514J6QeUGNL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CK1V24GW/?tag=tolees-21'
 descuento: '40.03'
-average: '10.052121212121211'
+average: '9.9228571428571417'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

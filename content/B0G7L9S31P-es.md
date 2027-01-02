@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'PLAYMOBIL My Life Centro Entrenamiento Fútbol'
-date: 2026-12-28 21:53:53
+date: 2027-01-02 12:53:14
 image: 'https://m.media-amazon.com/images/I/41shWWVJEQL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0G7L9S31P/?tag=tolees-21'
 descuento: '18.20'
-average: '10.328571428571427'
+average: '10.161249999999999'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
